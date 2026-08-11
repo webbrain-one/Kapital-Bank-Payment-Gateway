@@ -1,3 +1,5 @@
+
+
 Kapital-Bank-Payment-Gateway
 =======
 
@@ -44,8 +46,7 @@ For PreAuth Request use `pre_auth=True` (default is False)
 **Example (Complete/Reverse PreAuth Order):**
 
 ```python
->>> result = gateway.complete_order(order_id=12345, session_id="A12345",amount=10\
-description='54321',lang="AZ")
+>>> result = gateway.complete_order(order_id=12345, session_id="A12345", amount=10, description='54321', lang="AZ")
 >>> print(result)
 '00'
 >>> result = gateway.reverse_order(order_id=12345, session_id="A12345"\
@@ -115,4 +116,3 @@ status_code='00',order_description='12345/TAKSIT=5', currency=944, language_code
 >>> payment_information_obj
 >>> PaymentInformation(order_id=12345, session_id='A12345', order_type='Purchase' state='CREATED', amount=10, order_description='12345/TAKSIT=5', fee=0, create_date=datetime.datetime(2022, 5, 21, 3, 45, 4), pay_date=datetime.datetime(2022, 5, 21, 3, 45, 31))
 ```
-
